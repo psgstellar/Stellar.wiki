@@ -45,7 +45,7 @@
 ![git-branch-04.png](https://raw.githubusercontent.com/psgstellar/Stellar/wiki/assets/images/git/git-branch-04.png)
 
 4. 빨간색 네모 박스 내에 생성할 브런치명을 기입한다.
-- 브런치 명명규칙은 아랫쪽 섹션에서 다룬다. 
+- 브런치 명명규칙은 아랫쪽 섹션에서 다룰 예정. 
 - 필자는 issue number 2에 해당하는 issue를 해결하는 작업을 진행할 것이므로, feature/issue-#2를 기입하였다.
 - Checkout branch를 체크하면 브런치 생성 이후 곧바로 해당 브런치로 이동한다.
 
