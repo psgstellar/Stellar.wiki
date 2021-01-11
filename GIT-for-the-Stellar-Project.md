@@ -116,6 +116,23 @@
 
 10. Create pull request를 누른다.
 
+## 정리(그림)
+
+지금까지 한 작업은 다음 그림으로 요약할 수 있다.
+
+![git-branch-09.png](https://raw.githubusercontent.com/psgstellar/Stellar/wiki/assets/images/git/git-branch-09.png)
+
+- 1번 New Branch from Selected...에서 from에 해당하는 브런치는 main이다.
+- 2번 New Branch from Selected...에서 from에 해당하는 브런치는 wiki이다.
+
+> 즉, 브런치를 생성하는 것만큼이나 중요한 것이 어떤 브런치에서 분기하여 생성할 것이냐이다. 그러므로 항상 신중에 신중을 기해서 from에 해당하는 브런치를 잘 선택하자.
+
+- 또한, PR(Pull Request)에 해당하는 선을 점선으로 표기한 이유는 아직 Merge되지 않았기 때문이다. PR은 해당 Merge에 대해 모두의 동의를 얻는 작업이라 생각하면 된다.
+- 만약 모두의 동의를 얻었다면, Merge 담당자가 이를 Merge하면 된다.
+- 그래서 PR을 날릴 때 Reviewers(검토자)를 선택한 것이다.
+- 검토자들의 의견이 모두 합치되었을 때 담당자가 해당 브런치를 목적 브런치에 병합시키는 것이다.
+
+
 ## References
 
 [Ellun's Library](https://ellun.tistory.com/280)
