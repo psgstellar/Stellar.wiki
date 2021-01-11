@@ -164,6 +164,55 @@
 - 검토자들의 의견이 모두 합치되었을 때 담당자가 해당 브런치를 목적 브런치에 병합시키는 것이다.
 
 
+##git 명령어 정리
+
+#1.설치 및 설정
+
+- git 설치
+- Linux OS : $sudo apt-get install git
+- Windows OS : $pip install git
+- 버전 확인 : $ git --version
+
+- 브랜치 생성 및 전환
+$git checkout -b[branch name]
+
+-  변경된 파일 확인
+$git status
+
+- 변경된 코드 파일을 커밋 리스트에 추가
+$git add[file name]
+(git status 상의 변경 파일 모두 add: $git add.
+
+- 커밋 생성
+$git commit -m"커밋 설명 작성"
+
+-마스터 브랜치로 이동
+$git checkout master
+
+-작업한 브랜치를 마스터에 병합
+$git merge [branch name]
+
+-git 에 업로드
+$git push >로그인 필요
+
+# 주의 사항
+특정 브랜치에서 파일을 추가&수정 후 커밋하지 않은 상태에서 다른 브랜치로 merge 할 경우 오류 발생
+>>please commit your changes or stash them before you switch branches
+
+위와 같은 오류가 발생할떄가 있는데 그럴떄는 이렇게 입력 하면 된다.
+
+- git stash 현재 진행중이던 내용 임시저장
+
+임시저장 관련 명령어
+
+- $git stash list (임시저장된 변경내용 확인)
+- $git stash apply(가장 최근 임시 저장된 내용을 현재 branch 에 적용만)
+- $git stash pop (가장 최근에 임시저장된 내용을 현재 branch 에 적용후 임시저장 삭제)
+- $git stash drop (stash에 저장된 내용 삭제)
+
+  
+
+
 ## References
 
 [Ellun's Library](https://ellun.tistory.com/280)
